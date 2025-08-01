@@ -15,7 +15,9 @@ const CertificationsSection = () => {
       description: "Demonstrates foundational knowledge of cloud services and how those services are provided with Microsoft Azure.",
       skills: ["Azure Services", "Cloud Concepts", "Azure Pricing", "Security & Compliance"],
       color: "primary",
-      verified: true
+      verified: true,
+      verifyUrl: "https://www.credly.com/badges/39f32aa2-a5b5-497d-9fea-90b493862f1a/public_url" // #addhere
+
     },
     {
       title: "GCP Professional Cloud Architect",
@@ -27,7 +29,9 @@ const CertificationsSection = () => {
       description: "Validates ability to design, develop, and manage robust, secure, scalable, highly available, and dynamic solutions to drive business objectives.",
       skills: ["GCP Architecture", "Solution Design", "Security", "Cost Optimization"],
       color: "secondary",
-      verified: true
+      verified: true,
+      verifyUrl: "https://www.credly.com/badges/243e9fbe-b2f0-495b-9c2c-d8803cdcb4bd/public_url" // #addhere
+
     },
     {
       title: "AWS Certified Cloud Practitioner",
@@ -39,7 +43,8 @@ const CertificationsSection = () => {
       description: "Validates overall understanding of the AWS Cloud, independent of specific technical roles addressed by other AWS Certifications.",
       skills: ["AWS Services", "Cloud Economics", "Security", "Cloud Architecture"],
       color: "accent",
-      verified: true
+      verified: true,
+      verifyUrl: "https://www.credly.com/badges/8cc9574f-03d4-41fe-9059-ea04bf9f724f/public_url" // #addhere
     },
     {
       title: "Azure Administrator Associate",
@@ -51,7 +56,8 @@ const CertificationsSection = () => {
       description: "Validates skills and knowledge to implement, manage, and monitor identity, governance, storage, compute, and virtual networks in a cloud environment.",
       skills: ["Azure Administration", "Virtual Networks", "Storage Management", "Identity Management"],
       color: "primary",
-      verified: true
+      verified: true,
+      verifyUrl: "https://www.credly.com/badges/39f32aa2-a5b5-497d-9fea-90b493862f1a/public_url" // #addhere
     }
   ];
 
@@ -118,7 +124,7 @@ const CertificationsSection = () => {
             <span className="bg-gradient-primary bg-clip-text text-transparent">Certifications</span> & Credentials
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Industry-recognized certifications validating expertise in cloud platforms, 
+            Industry-recognized certifications validating expertise in cloud platforms,
             DevOps practices, and enterprise-grade infrastructure management.
           </p>
         </div>
@@ -156,7 +162,7 @@ const CertificationsSection = () => {
                     </div>
                   </div>
                 </CardHeader>
-                
+
                 <CardContent className="space-y-4">
                   <div className="flex items-center justify-between">
                     <Badge className={colors.badge}>
@@ -167,16 +173,16 @@ const CertificationsSection = () => {
                       {cert.date} • {cert.status}
                     </div>
                   </div>
-                  
+
                   <p className="text-sm text-muted-foreground leading-relaxed">
                     {cert.description}
                   </p>
-                  
+
                   <div>
                     <h4 className="font-semibold text-sm mb-2">Key Skills Covered</h4>
                     <div className="flex flex-wrap gap-1">
                       {cert.skills.map((skill, skillIndex) => (
-                        <Badge 
+                        <Badge
                           key={skillIndex}
                           variant="outline"
                           className="text-xs bg-muted/30 border-muted hover:bg-muted/50"
@@ -186,15 +192,23 @@ const CertificationsSection = () => {
                       ))}
                     </div>
                   </div>
-                  
-                  <Button 
-                    variant="outline" 
-                    size="sm" 
-                    className="w-full mt-4 hover:bg-primary/10 hover:border-primary/30"
+
+                  <a
+                    href={cert.verifyUrl} // #addhere
+                    target="_blank"
+                    rel="noopener noreferrer"
                   >
-                    <ExternalLink className="h-4 w-4 mr-2" />
-                    Verify Credential
-                  </Button>
+
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      className="w-full mt-4 hover:bg-primary/10 hover:text-white hover:border-primary/30"
+                    >
+                      <ExternalLink className="h-4 w-4 mr-2 hover:text-white" />
+                      Verify Credential
+                    </Button>
+                  </a>
+
                 </CardContent>
               </Card>
             );
@@ -209,21 +223,21 @@ const CertificationsSection = () => {
               <div className="text-sm text-muted-foreground">Active Certifications</div>
             </CardContent>
           </Card>
-          
+
           <Card className="glass border-card-border text-center hover-lift">
             <CardContent className="p-6">
               <div className="text-3xl font-bold text-secondary mb-2">3</div>
               <div className="text-sm text-muted-foreground">Cloud Platforms</div>
             </CardContent>
           </Card>
-          
+
           <Card className="glass border-card-border text-center hover-lift">
             <CardContent className="p-6">
               <div className="text-3xl font-bold text-accent mb-2">2024</div>
               <div className="text-sm text-muted-foreground">Latest Certification</div>
             </CardContent>
           </Card>
-          
+
           <Card className="glass border-card-border text-center hover-lift">
             <CardContent className="p-6">
               <div className="text-3xl font-bold text-primary-glow mb-2">100%</div>
@@ -278,7 +292,7 @@ const CertificationsSection = () => {
                     <p className="text-xs text-muted-foreground">Gaining proficiency across AWS, Azure, and GCP platforms</p>
                   </div>
                 </div>
-                
+
                 <div className="flex items-start gap-3">
                   <CheckCircle className="h-4 w-4 text-secondary mt-1" />
                   <div>
@@ -286,7 +300,7 @@ const CertificationsSection = () => {
                     <p className="text-xs text-muted-foreground">Building from foundational to professional-level certifications</p>
                   </div>
                 </div>
-                
+
                 <div className="flex items-start gap-3">
                   <CheckCircle className="h-4 w-4 text-secondary mt-1" />
                   <div>
